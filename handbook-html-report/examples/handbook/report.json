@@ -1,0 +1,108 @@
+{
+ "layout": "handbook",
+ "brand": "demo",
+ "title": "範例系統手冊",
+ "revision": "draft",
+ "kicker": "格式示範",
+ "heading": "範例系統架構",
+ "lead": "內容皆為虛構。",
+ "metrics": [
+  {
+   "label": "測試",
+   "value": null,
+   "note": "沒有證據時填 null"
+  },
+  {
+   "label": "模組",
+   "value": "3"
+  }
+ ],
+ "sections": [
+  {
+   "group": "架構",
+   "title": "定位",
+   "source": "docs/demo.md",
+   "blocks": [
+    {
+     "type": "callout",
+     "title": "重點",
+     "text": "以 `config` 控制 **行為**。"
+    },
+    {
+     "type": "cards",
+     "cards": [
+      {
+       "title": "之前",
+       "items": [
+        "手動"
+       ]
+      },
+      {
+       "title": "之後",
+       "items": [
+        "自動"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "架構",
+   "title": "分層",
+   "blocks": [
+    {
+     "type": "layers",
+     "layers": [
+      {
+       "name": "介面層",
+       "note": "CLI",
+       "desc": "接收指令"
+      },
+      {
+       "name": "核心層",
+       "note": "engine",
+       "desc": "執行流程"
+      },
+      {
+       "name": "儲存層",
+       "note": "files",
+       "desc": "保存結果"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "group": "操作",
+   "title": "流程",
+   "blocks": [
+    {
+     "type": "stages",
+     "stages": [
+      {
+       "title": "啟動",
+       "code": "demo start",
+       "items": [
+        "建立工作目錄"
+       ]
+      }
+     ]
+    },
+    {
+     "type": "table",
+     "columns": [
+      "項目",
+      "結果"
+     ],
+     "rows": [
+      [
+       "啟動",
+       null
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

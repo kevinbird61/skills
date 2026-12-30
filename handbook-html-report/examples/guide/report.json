@@ -1,0 +1,73 @@
+{
+ "layout": "guide",
+ "brand": "demo",
+ "title": "範例操作手冊",
+ "revision": "draft",
+ "kicker": "How-To",
+ "heading": "範例操作手冊",
+ "lead": "內容皆為虛構。",
+ "flow": [
+  {
+   "section": 1,
+   "title": "安裝",
+   "desc": "準備環境"
+  },
+  {
+   "section": 2,
+   "title": "檢查",
+   "desc": "確認結果"
+  }
+ ],
+ "sections": [
+  {
+   "group": "入門",
+   "title": "安裝",
+   "blocks": [
+    {
+     "type": "tabs",
+     "tabs": [
+      {
+       "name": "Linux",
+       "blocks": [
+        {
+         "type": "code",
+         "title": "bash",
+         "code": "demo install"
+        }
+       ]
+      },
+      {
+       "name": "Windows",
+       "blocks": [
+        {
+         "type": "code",
+         "title": "PowerShell",
+         "code": "demo.exe install"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "callout",
+     "tone": "warn",
+     "title": "注意",
+     "text": "先備份設定。"
+    }
+   ]
+  },
+  {
+   "group": "確認",
+   "title": "檢查",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      "設定已備份",
+      "版本正確"
+     ]
+    }
+   ]
+  }
+ ]
+}

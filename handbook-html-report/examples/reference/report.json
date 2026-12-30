@@ -1,0 +1,45 @@
+{
+ "layout": "reference",
+ "brand": "demo",
+ "title": "範例指令字典",
+ "heading": "範例指令字典",
+ "lead": "內容皆為虛構。",
+ "categories": {
+  "core": {
+   "label": "核心",
+   "tone": "info"
+  },
+  "extra": {
+   "label": "擴充",
+   "tone": "ok"
+  }
+ },
+ "groups": [
+  {
+   "id": "file",
+   "desc": "檔案操作"
+  },
+  {
+   "id": "net",
+   "desc": "網路操作"
+  }
+ ],
+ "entries": [
+  {
+   "name": "file read",
+   "group": "file",
+   "category": "core",
+   "syntax": "file read <path>",
+   "usage": "讀取檔案。",
+   "source": "`demo/file.py`"
+  },
+  {
+   "name": "net ping",
+   "group": "net",
+   "category": "extra",
+   "syntax": "net ping <host>",
+   "usage": "檢查連線。",
+   "detail": "送出一次要求。"
+  }
+ ]
+}

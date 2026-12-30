@@ -1,0 +1,146 @@
+
+:root, [data-theme="light"] {
+  --bg-canvas: #F8FAFC;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F1F5F9;
+  --bg-code: #F1F5F9;
+  --bg-header: rgba(255, 255, 255, 0.90);
+  --ink-1: #0F172A;
+  --ink-2: #334155;
+  --ink-3: #64748B;
+  --line: #E2E8F0;
+  --line-strong: #CBD5E1;
+  --accent: #2563EB;
+  --accent-soft: #EFF6FF;
+  --accent-border: #BFDBFE;
+  --ok: #059669;
+  --ok-soft: #ECFDF5;
+  --ok-border: #A7F3D0;
+  --warn: #D97706;
+  --warn-soft: #FFFBEB;
+  --warn-border: #FDE68A;
+  --err: #DC2626;
+  --err-soft: #FEF2F2;
+  --err-border: #FECACA;
+  --violet: #7C3AED;
+  --violet-soft: #F5F3FF;
+  --violet-border: #DDD6FE;
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+[data-theme="dark"] {
+  --bg-canvas: #0B1120;
+  --bg-surface: #111827;
+  --bg-subtle: #1E293B;
+  --bg-code: #1E293B;
+  --bg-header: rgba(15, 23, 42, 0.88);
+  --ink-1: #F8FAFC;
+  --ink-2: #CBD5E1;
+  --ink-3: #94A3B8;
+  --line: #1E293B;
+  --line-strong: #334155;
+  --accent: #38BDF8;
+  --accent-soft: rgba(56, 189, 248, 0.12);
+  --accent-border: rgba(56, 189, 248, 0.35);
+  --ok: #34D399;
+  --ok-soft: rgba(16, 185, 129, 0.12);
+  --ok-border: rgba(16, 185, 129, 0.35);
+  --warn: #FBBF24;
+  --warn-soft: rgba(245, 158, 11, 0.12);
+  --warn-border: rgba(245, 158, 11, 0.35);
+  --violet: #A78BFA;
+  --violet-soft: rgba(139, 92, 246, 0.12);
+  --violet-border: rgba(139, 92, 246, 0.35);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: var(--bg-canvas);
+  color: var(--ink-1);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  line-height: 1.65;
+}
+code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.84em;
+  background: var(--bg-code);
+  padding: 0.14em 0.4em;
+  border-radius: 5px;
+  border: 1px solid var(--line);
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+header.top-nav {
+  position: sticky; top: 0; z-index: 100;
+  background: var(--bg-header);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.nav-inner {
+  max-width: 1440px; margin: 0 auto; height: 60px; padding: 0 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.02rem; }
+.brand-mark { background: var(--accent); color: #FFF; font-family: monospace; font-size: 0.8rem; padding: 3px 8px; border-radius: 6px; }
+.ctrl-btn {
+  background: var(--bg-surface); color: var(--ink-2); border: 1px solid var(--line-strong);
+  padding: 6px 12px; border-radius: 6px; font-size: 0.8rem; font-weight: 600; cursor: pointer;
+}
+.ctrl-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+.container { max-width: 1440px; margin: 0 auto; padding: 28px 24px 80px; }
+.masthead {
+  background: var(--bg-surface); border: 1px solid var(--line); border-top: 4px solid var(--accent);
+  border-radius: 12px; padding: 26px 30px; margin-bottom: 24px; box-shadow: var(--shadow-sm);
+}
+.masthead h1 { font-size: 1.65rem; font-weight: 800; margin-bottom: 8px; }
+.meta-strip {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px; margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line);
+}
+.meta-item { background: var(--bg-subtle); padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line); }
+.meta-item .m-lbl { font-size: 0.72rem; text-transform: uppercase; color: var(--ink-3); font-weight: 700; }
+.meta-item .m-val { font-size: 1.25rem; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
+
+.card {
+  background: var(--bg-surface); border: 1px solid var(--line);
+  border-radius: 12px; padding: 26px 30px; margin-bottom: 24px; box-shadow: var(--shadow-sm);
+}
+.card h2 { font-size: 1.25rem; font-weight: 800; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+
+.badge {
+  display: inline-flex; align-items: center; padding: 2px 9px; border-radius: 999px;
+  font-size: 0.74rem; font-weight: 700; border: 1px solid transparent; white-space: nowrap;
+}
+.b-ok { background: var(--ok-soft); color: var(--ok); border-color: var(--ok-border); }
+.b-info { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+.b-warn { background: var(--warn-soft); color: var(--warn); border-color: var(--warn-border); }
+.b-violet { background: var(--violet-soft); color: var(--violet); border-color: var(--violet-border); }
+
+.filter-bar {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+  background: var(--bg-subtle); padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line);
+  margin-bottom: 16px;
+}
+.search-input {
+  flex: 1; min-width: 240px; padding: 8px 12px; border-radius: 6px;
+  border: 1px solid var(--line-strong); background: var(--bg-surface); color: var(--ink-1);
+  font-size: 0.88rem;
+}
+.flt-btn {
+  background: var(--bg-surface); color: var(--ink-2); border: 1px solid var(--line-strong);
+  padding: 6px 11px; border-radius: 6px; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+}
+.flt-btn.active { background: var(--accent); color: #FFF; border-color: var(--accent); }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+table.doc-tbl { width: 100%; border-collapse: collapse; font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+table.doc-tbl th {
+  background: var(--bg-subtle); color: var(--ink-1); font-weight: 700; font-size: 0.75rem;
+  text-transform: uppercase; padding: 10px 12px; white-space: nowrap; text-align: left; border-bottom: 1px solid var(--line-strong);
+}
+table.doc-tbl td { padding: 11px 12px; border-bottom: 1px solid var(--line); color: var(--ink-2); vertical-align: top; }
+table.doc-tbl tr:hover td { background: var(--bg-subtle); }
+
+.cmd-syn { margin-bottom: 4px; font-size: 0.82rem; color: var(--ink-1); }
+.cmd-ctx { margin-bottom: 4px; font-size: 0.85rem; color: var(--ink-1); font-weight: 500; }
+.cmd-mech { font-size: 0.81rem; color: var(--ink-3); line-height: 1.5; }
